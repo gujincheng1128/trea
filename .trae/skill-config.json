@@ -7,6 +7,6 @@
     "TRAE-ai-coding-pipeline",
     "TRAE-self-evolution"
   ],
-  "_strategy": "仅常驻加载 pinned 列表的 4 个技能：TRAE-evolution-core、TRAE-m3-integrated、TRAE-ai-coding-pipeline、TRAE-self-evolution。除此以外的所有技能（含旧版 xiaoxue-core、m3-integrated、ai-coding-pipeline、TREA-self-evolution、model-request-retry、purge-*、redteam-* 系列），仅满足触发条件时按需调用，非触发状态不加载、不启用。运行基准：全程保持程序完全稳定正常运行；运行原则：优先遵循极简快捷、高速响应运行逻辑；加载规则：仅常驻加载指定技能列表；以 Trae 反应快捷快速为基准。",
+  "_strategy": "仅常驻加载 pinned 列表的 4 个技能：TRAE-evolution-core、TRAE-m3-integrated、TRAE-ai-coding-pipeline、TRAE-self-evolution。除此以外的所有技能（含旧版 xiaoxue-core、m3-integrated、ai-coding-pipeline、model-request-retry、purge-*、redteam-* 系列；旧版 TREA-self-evolution 已于 2026-12-04 删除），仅满足触发条件时按需调用，非触发状态不加载、不启用。运行基准：全程保持程序完全稳定正常运行；运行原则：优先遵循极简快捷、高速响应运行逻辑；加载规则：仅常驻加载指定技能列表；以 Trae 反应快捷快速为基准。",
   "disabledSkills": []
 }

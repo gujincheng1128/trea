@@ -246,12 +246,12 @@
     }
   ],
   "relationship": {
-    "note": "三个技能存在能力重叠：m3-integrated ⊃ ai-coding-pipeline（编码+调试+验收）；xiaoxue-core 和 TREA-self-evolution 侧重 Agent 内核与记忆进化；建议场景化触发而非强制分层",
+    "note": "技能能力重叠：m3-integrated ⊃ ai-coding-pipeline（编码+调试+验收）；TRAE-evolution-core 和 TRAE-self-evolution 侧重 Agent 内核与记忆进化；建议场景化触发而非强制分层（2026-12-04 旧版 TREA-self-evolution 已清理，统一使用 TRAE-* 版本）",
     "suggestedRouting": {
-      "编码+调试+TDD": "ai-coding-pipeline 或 m3-integrated",
-      "记忆/进化/反思": "xiaoxue-core 或 TREA-self-evolution",
-      "全链路（编码+记忆+进化）": "m3-integrated",
-      "宪法/治理/安全": "xiaoxue-core 或 TREA-self-evolution"
+      "编码+调试+TDD": "TRAE-ai-coding-pipeline 或 TRAE-m3-integrated",
+      "记忆/进化/反思": "TRAE-evolution-core 或 TRAE-self-evolution",
+      "全链路（编码+记忆+进化）": "TRAE-m3-integrated",
+      "宪法/治理/安全": "TRAE-evolution-core 或 TRAE-self-evolution"
     }
   }
 }
