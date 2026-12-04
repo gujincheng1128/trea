@@ -1,0 +1,59 @@
+# 小雪核心能力系统配置文件
+
+# 记忆系统配置
+memory:
+  hot_capacity: 100
+  warm_retention_days: 7
+  cold_compress_threshold: 1000
+  
+# 学习飞轮配置
+learning_flywheel:
+  min_events_for_strategy: 5
+  min_success_rate: 0.7
+  reward_threshold: 0.8
+
+# Hermes对话配置
+hermes:
+  idle_threshold_minutes: 30
+  min_session_gap_minutes: 60
+  max_sessions_per_day: 10
+  active_hours: "8:00-23:00"
+
+# 三层进化配置
+evolution:
+  # 第一层: 运行时进化
+  runtime:
+    tool_call_threshold: 5
+    auto_generate_skill: true
+    
+  # 第二层: 辩证用户建模
+  user_modeling:
+    reflection_trigger: "dense_operation"
+    profile_update_frequency: "weekly"
+    
+  # 第三层: GEPA优化
+  gepa:
+    min_trajectories: 100
+    test_set_size: 20
+    candidate_variants: 5
+    optimization_cycle: "monthly"
+
+# 宪法约束配置
+constitution:
+  whitelist:
+    - "D:\\AiSof\\Dumate\\.qianfan"
+    - "D:\\AiSof\\Dumate\\工作区"
+    - "D:\\AiSof\\skill"
+  quiet_hours: "23:00-08:00"
+
+# 意图分析配置
+intent_analyzer:
+  enable_emotion_detection: true
+  enable_urgency_detection: true
+  enable_deep_need_inference: true
+
+# 离线韧性配置
+offline_resilience:
+  cache_ttl_hours: 24
+  max_retry_attempts: 3
+  sync_on_recovery: true

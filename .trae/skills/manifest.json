@@ -1,0 +1,257 @@
+{
+  "manifestVersion": "1.0.0",
+  "generatedAt": "2026-12-04T12:00:00+08:00",
+  "projectRoot": "g:\\trae\\xiangmu",
+  "skillsRoot": ".trae/skills",
+  "total": 8,
+  "skills": [
+    {
+      "folder": "xiaoxue-core",
+      "name": "xiaoxue-core",
+      "displayName": "小雪核心能力系统",
+      "version": "4.0.0",
+      "sourcePath": "G:\\AiSof\\skill\\xiaoxue-core",
+      "description": "小雪核心能力系统 v4.0 - 七层记忆 + 三层进化 + 知识蒸馏 + 八维度评分 + 宪法约束",
+      "author": "小雪 × 星空有你",
+      "tags": ["core", "memory", "evolution", "tools", "constitution", "distillation"],
+      "triggerWords": ["记忆", "进化", "反思", "知识蒸馏", "宪法", "八维度评分", "xiaoxue", "小雪", "SOUL", "记忆巩固"],
+      "entryPoints": {
+        "pythonModule": "core.memory_v3",
+        "cli": "xiaoxue_cli.py"
+      },
+      "fileCount": 27,
+      "coreModules": [
+        "memory_v3 (七层记忆)",
+        "unified_evolution (统一进化引擎)",
+        "knowledge_distiller (知识蒸馏)",
+        "eight_dim_scorer (八维度评分)",
+        "constitution (宪法约束)",
+        "tools_v3 (统一工具)",
+        "reflection (三阶反思)",
+        "self_correction (五大纠错)",
+        "mistake_warning (七大误区预警)"
+      ],
+      "runtime": {
+        "python": "3.13+",
+        "dependencies": "标准库 + SQLite FTS5"
+      },
+      "installedAt": "2026-11-16"
+    },
+    {
+      "folder": "m3-integrated",
+      "name": "m3-integrated",
+      "displayName": "m3 四大能力一体化技能",
+      "version": "1.0.0",
+      "sourcePath": "G:\\AiSof\\skill\\m3-integrated",
+      "description": "自进化 + 五层记忆 + 编码规范 + 调试闭环，覆盖 写代码→调试→验证→记忆→进化 全链路",
+      "author": "m3 team",
+      "tags": ["evolution", "memory", "coding", "debug", "TDD", "five-layer", "four-engine"],
+      "triggerWords": ["自进化", "五层记忆", "写代码", "TDD", "编码", "调试", "bug", "修复", "重试", "记忆巩固", "梦境", "四角色协作", "m3", "编程", "重构", "代码审查", "学习闭环"],
+      "entryPoints": {
+        "pythonModule": "m3_integrated.core",
+        "cli": "python -m m3_integrated"
+      },
+      "fileCount": 37,
+      "coreModules": [
+        "evolution (自进化引擎 - 三层飞轮 + 五步进化 + 四角色)",
+        "memory (五层记忆系统 - HOT/WARM/COLD/DREAM/SOUL + 梦境巩固协议)",
+        "coding (编码规范 - Karpathy 四原则 + TDD + 代码评审)",
+        "debug (调试闭环 - 六类错误分类 + 指数退避重试 + 反思三问)"
+      ],
+      "runtime": {
+        "python": "3.13+",
+        "dependencies": "标准库；ruff/mypy/pytest 可选（验收门禁）"
+      },
+      "sources": ["m3-evolution", "m3-memory", "m3-coding", "m3-debug"],
+      "installedAt": "2026-11-16"
+    },
+    {
+      "folder": "ai-coding-pipeline",
+      "name": "ai-coding-pipeline",
+      "displayName": "AI 编码流水线（融合版）",
+      "version": "1.0.0",
+      "sourcePath": "G:\\AiSof\\skill\\ai-coding-pipeline",
+      "description": "需求理解 → 代码编写（TDD 红绿重构）→ 自我调试 → 验收门禁（ruff/mypy/pytest）→ 打包报告",
+      "author": "",
+      "tags": ["coding", "pipeline", "TDD", "debug", "acceptance", "ruff", "mypy", "pytest"],
+      "triggerWords": ["写代码", "编程", "实现功能", "新建文件", "添加功能", "重构", "调试", "bug", "修复", "报错", "出错", "失败", "retry", "重试", "测试", "TDD", "验收", "代码审查", "review", "打包"],
+      "entryPoints": {
+        "pythonModule": "ai_coding_pipeline",
+        "cli": "python -m ai_coding_pipeline"
+      },
+      "fileCount": 12,
+      "coreModules": [
+        "编写引擎 (Karpathy 四原则 + TDD 红绿重构)",
+        "调试引擎 (六类错误识别 + 指数退避重试)",
+        "验收引擎 (ruff + mypy + pytest + 覆盖率 ≥ 80%)"
+      ],
+      "runtime": {
+        "python": "3.13+",
+        "dependencies": "ruff, mypy, pytest, Git"
+      },
+      "qualityGate": {
+        "ruff": "无错误/警告",
+        "mypy": "无类型错误",
+        "pytest": "全部通过",
+        "coverage": "≥ 80%"
+      },
+      "installedAt": "2026-11-16"
+    },
+    {
+      "folder": "TRAE-self-evolution",
+      "name": "TRAE-self-evolution",
+      "displayName": "自进化 Agent 内核",
+      "version": "5.0.0",
+      "sourcePath": "G:\\AiSof\\skill\\TREA-self-evolution",
+      "description": "六层闭环 + 三层飞轮进化 + 知识蒸馏 + 技能库 + 宪法治理，纯标准库可离线运行",
+      "author": "",
+      "tags": ["self-evolution", "agent", "memory", "skill-generation", "reflection", "governance"],
+      "triggerWords": ["自进化", "Agent", "六层闭环", "三层飞轮", "知识蒸馏", "宪法治理", "技能库", "轨迹", "reuse", "reflect", "deposit", "flow"],
+      "entryPoints": {
+        "pythonModule": "unified_evo",
+        "cli": "python cli.py"
+      },
+      "fileCount": 27,
+      "coreModules": [
+        "workflow (六层闭环 - Observe→Reuse→Execute→Reflect→Deposit→Flow)",
+        "memory (冻结/热/SQLite-FTS5/技能四层记忆 + 双重去重)",
+        "distiller (规则/回调抽取 + 六类知识 + 质量门禁)",
+        "scorer (八维评分 + 评审器融合)",
+        "reflection (三阶反思 - 结果校验→路径归因→因果反事实)",
+        "evolver (L1/L2/L3 三层进化 + 历史回滚)",
+        "constitution (三域规则 + 命令/路径拦截 + 审计日志)",
+        "trigger (五维信号加权 + 冷却机制)",
+        "skills (SKILL.md 技能库 + Tier0 分级加载)"
+      ],
+      "runtime": {
+        "python": ">=3.10",
+        "dependencies": "无（可选 PyYAML 读取 YAML 配置）"
+      },
+      "tiers": {
+        "L1": "运行时即时进化",
+        "L2": "系统级提示词优化（需评估器）",
+        "L3": "轨迹导出 / SFT 数据生成"
+      },
+      "installedAt": "2026-11-16"
+    },
+    {
+      "folder": "model-request-retry",
+      "name": "model-request-retry",
+      "displayName": "模型请求限流自愈",
+      "version": "1.0.0",
+      "sourcePath": "",
+      "description": "检测 renderer.log 中的 429 Too Many Requests，按指数退避等待后自动重试被打断的任务，无需手动展开服务商错误信息排查",
+      "author": "",
+      "tags": ["429", "rate-limit", "retry", "backoff", "self-heal", "always-on"],
+      "triggerWords": ["429", "Too Many Requests", "限流", "请求失败", "报错", "刷新", "重试", "rate limit"],
+      "entryPoints": {
+        "script": "scripts/detect-429.ps1"
+      },
+      "fileCount": 4,
+      "coreModules": [
+        "SKILL.md (常驻检测流程 + 决策表 + 指数退避 + 重试动作 + 后台监听)",
+        "scripts/detect-429.ps1 (定位最新 renderer.log 并匹配 429)",
+        "scripts/monitor-429.ps1 (后台轮询监听 + 指数退避 + 重试调度)",
+        "run-monitor.ps1 (快捷启动器：前台/后台/状态/停止)"
+      ],
+      "runtime": {
+        "powershell": "5.1+",
+        "dependencies": "无（纯标准库）"
+      },
+      "installedAt": "2026-11-23"
+    },
+    {
+      "folder": "TRAE-evolution-core",
+      "name": "TRAE-evolution-core",
+      "displayName": "TRAE 自进化进化内核",
+      "version": "1.0.1",
+      "sourcePath": "G:\\AiSof\\skill\\TRAE-evolution-core",
+      "description": "六层闭环+证据门控+四态完成判定+四层记忆(DCP巩固)+真GEPA遗传优化+4通道打包。用于需要做事可验证、沉淀可回滚、失败可续跑、进化可解释的复杂长任务",
+      "author": "",
+      "tags": ["self-evolution", "memory", "gate", "GEPA", "rollback", "trajectory"],
+      "triggerWords": ["自进化", "闭环", "验收门", "进化内核", "断点续跑", "GEPA优化", "打包发布", "记忆巩固"],
+      "entryPoints": {
+        "pythonModule": "core",
+        "cli": "python scripts/entry.py"
+      },
+      "fileCount": 30,
+      "coreModules": [
+        "engine (六层闭环)",
+        "gate (四态完成判定 + 证据门控)",
+        "memory (四层记忆 + DCP 巩固)",
+        "evolver (真 GEPA 遗传优化)",
+        "scorer (八维评分)",
+        "constitution (三域规则 + 命令/路径拦截)",
+        "trajectory (JSONL 轨迹 + Alpaca 导出)",
+        "packaging (4 通道打包)"
+      ],
+      "runtime": {
+        "python": ">=3.10",
+        "dependencies": "标准库"
+      },
+      "installedAt": "2026-12-04"
+    },
+    {
+      "folder": "TRAE-m3-integrated",
+      "name": "TRAE-m3-integrated",
+      "displayName": "TRAE m3 四大能力一体化技能",
+      "version": "1.0.0",
+      "sourcePath": "G:\\AiSof\\skill\\TRAE-m3-integrated",
+      "description": "自进化 + 五层记忆 + 编码规范 + 调试闭环，覆盖 写代码→调试→验证→记忆→进化 全链路（TRAE 版）",
+      "author": "m3 team",
+      "tags": ["evolution", "memory", "coding", "debug", "TDD", "five-layer", "four-engine"],
+      "triggerWords": ["自进化", "五层记忆", "写代码", "TDD", "编码", "调试", "bug", "修复", "重试", "记忆巩固", "梦境", "四角色协作", "m3", "编程", "重构", "代码审查", "学习闭环"],
+      "entryPoints": {
+        "pythonModule": "m3_integrated.core",
+        "cli": "python -m m3_integrated"
+      },
+      "fileCount": 44,
+      "coreModules": [
+        "evolution (自进化引擎 - 三层飞轮 + 五步进化 + 四角色)",
+        "memory (五层记忆系统 + 梦境巩固协议)",
+        "coding (编码规范 - Karpathy 四原则 + TDD + 代码评审)",
+        "debug (调试闭环 - 六类错误分类 + 指数退避重试)"
+      ],
+      "runtime": {
+        "python": ">=3.10",
+        "dependencies": "标准库；ruff/mypy/pytest 可选（验收门禁）"
+      },
+      "installedAt": "2026-12-04"
+    },
+    {
+      "folder": "TRAE-ai-coding-pipeline",
+      "name": "TRAE-ai-coding-pipeline",
+      "displayName": "TRAE AI 编码流水线（融合版）",
+      "version": "1.0.0",
+      "sourcePath": "G:\\AiSof\\skill\\TRAE-ai-coding-pipeline",
+      "description": "需求理解 → 代码编写（TDD 红绿重构）→ 自我调试 → 验收门禁（ruff/mypy/pytest）→ 打包报告（TRAE 版）",
+      "author": "",
+      "tags": ["coding", "pipeline", "TDD", "debug", "acceptance", "ruff", "mypy", "pytest"],
+      "triggerWords": ["写代码", "编程", "实现功能", "新建文件", "添加功能", "重构", "调试", "bug", "修复", "报错", "出错", "失败", "retry", "重试", "测试", "TDD", "验收", "代码审查", "review", "打包"],
+      "entryPoints": {
+        "pythonModule": "ai_coding_pipeline",
+        "cli": "python -m ai_coding_pipeline"
+      },
+      "fileCount": 19,
+      "coreModules": [
+        "编写引擎 (Karpathy 四原则 + TDD 红绿重构)",
+        "调试引擎 (六类错误识别 + 指数退避重试)",
+        "验收引擎 (ruff + mypy + pytest + 覆盖率门禁)"
+      ],
+      "runtime": {
+        "python": ">=3.10",
+        "dependencies": "ruff, mypy, pytest, Git"
+      },
+      "installedAt": "2026-12-04"
+    }
+  ],
+  "relationship": {
+    "note": "三个技能存在能力重叠：m3-integrated ⊃ ai-coding-pipeline（编码+调试+验收）；xiaoxue-core 和 TREA-self-evolution 侧重 Agent 内核与记忆进化；建议场景化触发而非强制分层",
+    "suggestedRouting": {
+      "编码+调试+TDD": "ai-coding-pipeline 或 m3-integrated",
+      "记忆/进化/反思": "xiaoxue-core 或 TREA-self-evolution",
+      "全链路（编码+记忆+进化）": "m3-integrated",
+      "宪法/治理/安全": "xiaoxue-core 或 TREA-self-evolution"
+    }
+  }
+}

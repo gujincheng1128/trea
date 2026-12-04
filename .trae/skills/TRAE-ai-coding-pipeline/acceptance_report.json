@@ -1,0 +1,17 @@
+{
+  "passed": false,
+  "checks": {
+    "ruff": {
+      "passed": false,
+      "output": "command not found: ruff"
+    },
+    "mypy": {
+      "passed": false,
+      "output": "command not found: mypy"
+    },
+    "pytest": {
+      "passed": false,
+      "output": "command not found: pytest"
+    }
+  }
+}

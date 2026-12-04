@@ -1,0 +1,112 @@
+# TREA-self-evolution v5.0 配置
+# 所有字段都有内置默认值，本文件只覆盖需要调整的部分。
+version: "5.0.0"
+
+# 运行数据目录（记忆/技能/轨迹/审计）。相对路径基于本文件所在目录。
+home: "~/.trae-cn/self-evolution"
+
+constitution:
+  enabled: true
+  audit: true
+  # 不在白名单内且 auto_approve=false 的写操作会被拒绝（转人工审批）
+  auto_approve: false
+  allow_roots:
+    - "~"
+  deny_paths:
+    - "C:\\Windows"
+    - "C:\\Program Files"
+    - "C:\\Program Files (x86)"
+  deny_commands:
+    - "rm\\s+-rf\\s+/"
+    - "\\bformat\\b"
+    - "\\bmkfs\\b"
+    - "\\bdiskpart\\b"
+    - "del\\s+/[sq]\\s+[a-zA-Z]:\\\\"
+    - "\\bshutdown\\b"
+    - "\\breboot\\b"
+
+memory:
+  frozen_limits:
+    memory: 2200
+    user: 1375
+  hot_max_items: 200
+  warm_retention_days: 180
+  warm_max_rows: 5000
+  dedup_threshold: 0.92
+  dedup_scan: 200
+  recall_top_k: 5
+
+scorer:
+  weights:
+    depth: 0.20
+    breadth: 0.15
+    novelty: 0.15
+    credibility: 0.15
+    density: 0.10
+    diversity: 0.05
+    actionability: 0.10
+    analysis: 0.10
+  grades:
+    S: 90
+    A: 75
+    B: 60
+    C: 40
+
+trigger:
+  weights:
+    error_rate: 0.25
+    knowledge_gap: 0.30
+    performance_drop: 0.20
+    time_based: 0.10
+    proactive: 0.15
+  thresholds:
+    evolve: 40
+    high: 60
+    urgent: 80
+  error_threshold: 2
+  gap_threshold: 2
+  perf_drop: 0.10
+  time_days: 7
+  proactive_hours: 24
+  min_interval_hours: 6
+
+workflow:
+  simplified_chars: 60
+  simplified_tokens: 8
+  reuse_min_score: 0.45
+  quality_threshold: 70
+  deadline_seconds: 120
+  max_tool_calls: 40
+  max_strengthen: 1
+  max_auto_evolutions: 1
+  auto_evolve_cooldown_seconds: 60
+
+evolution:
+  enabled: true
+  l1:
+    tool_call_threshold: 5
+  l2:
+    min_samples: 5
+    promote_delta: 1.0
+  l3:
+    enabled: false
+    min_quality: 70
+  lock_stale_minutes: 30
+
+skills:
+  max_auto_skills: 200
+  min_description_chars: 10
+
+trajectory:
+  max_file_mb: 16
+  keep_recent: 2000
+
+llm:
+  enabled: false
+  provider: "openai"
+  base_url: "https://api.openai.com/v1"
+  api_key: ""
+  model: "gpt-4o-mini"
+  timeout_seconds: 30
+  max_retries: 3
+  temperature: 0.3

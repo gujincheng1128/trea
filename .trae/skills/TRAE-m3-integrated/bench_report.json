@@ -1,0 +1,116 @@
+[
+  {
+    "scenario": "压测0_基准预热",
+    "metrics": {
+      "duration_sec": 0.502,
+      "tasks_completed": 3,
+      "tasks_failed": 0,
+      "throughput_tasks_per_sec": 5.979,
+      "error_rate": 0.0,
+      "p50_latency_ms": 0.06,
+      "p95_latency_ms": 1.57,
+      "p99_latency_ms": 1.57,
+      "max_queue_len": 0,
+      "oom_count": 0,
+      "ipc_lost": 0,
+      "deadlock_count": 0,
+      "backpressure_triggered": false,
+      "snapshots": 1
+    }
+  },
+  {
+    "scenario": "压测1_大批量知识蒸馏",
+    "metrics": {
+      "duration_sec": 4.007,
+      "tasks_completed": 51,
+      "tasks_failed": 0,
+      "throughput_tasks_per_sec": 12.727,
+      "error_rate": 0.0,
+      "p50_latency_ms": 0.0,
+      "p95_latency_ms": 0.0,
+      "p99_latency_ms": 347.86,
+      "max_queue_len": 0,
+      "oom_count": 0,
+      "ipc_lost": 0,
+      "deadlock_count": 0,
+      "backpressure_triggered": false,
+      "snapshots": 8
+    }
+  },
+  {
+    "scenario": "压测2_高并发触发引擎",
+    "metrics": {
+      "duration_sec": 30.548,
+      "tasks_completed": 501,
+      "tasks_failed": 0,
+      "throughput_tasks_per_sec": 16.4,
+      "error_rate": 0.0,
+      "p50_latency_ms": 1472.72,
+      "p95_latency_ms": 5567.69,
+      "p99_latency_ms": 8470.78,
+      "max_queue_len": 0,
+      "oom_count": 0,
+      "ipc_lost": 0,
+      "deadlock_count": 0,
+      "backpressure_triggered": false,
+      "snapshots": 61
+    }
+  },
+  {
+    "scenario": "压测3_高频触发引擎",
+    "metrics": {
+      "duration_sec": 29.045,
+      "tasks_completed": 110,
+      "tasks_failed": 0,
+      "throughput_tasks_per_sec": 3.787,
+      "error_rate": 0.0,
+      "p50_latency_ms": 154.1,
+      "p95_latency_ms": 1235.31,
+      "p99_latency_ms": 1274.88,
+      "max_queue_len": 0,
+      "oom_count": 0,
+      "ipc_lost": 0,
+      "deadlock_count": 0,
+      "backpressure_triggered": false,
+      "snapshots": 58
+    }
+  },
+  {
+    "scenario": "压测4_GEPA大规模进化",
+    "metrics": {
+      "duration_sec": 0.502,
+      "tasks_completed": 500,
+      "tasks_failed": 0,
+      "throughput_tasks_per_sec": 995.818,
+      "error_rate": 0.0,
+      "p50_latency_ms": 0.05,
+      "p95_latency_ms": 0.12,
+      "p99_latency_ms": 0.14,
+      "max_queue_len": 0,
+      "oom_count": 0,
+      "ipc_lost": 0,
+      "deadlock_count": 0,
+      "backpressure_triggered": false,
+      "snapshots": 1
+    }
+  },
+  {
+    "scenario": "压测5_连续闭环处理",
+    "metrics": {
+      "duration_sec": 0.501,
+      "tasks_completed": 310,
+      "tasks_failed": 0,
+      "throughput_tasks_per_sec": 618.494,
+      "error_rate": 0.0,
+      "p50_latency_ms": 1.36,
+      "p95_latency_ms": 2.6,
+      "p99_latency_ms": 10.81,
+      "max_queue_len": 0,
+      "oom_count": 0,
+      "ipc_lost": 0,
+      "deadlock_count": 0,
+      "backpressure_triggered": false,
+      "snapshots": 1
+    }
+  }
+]

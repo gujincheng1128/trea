@@ -1,0 +1,145 @@
+# ============================================================
+# 小雪统一配置 v2.0
+# 三技能共享: xiaoxue-core + xiaoxue-hermes-dialogue + control-center
+# ============================================================
+
+# 统一路径配置
+unified:
+  # 主工作区
+  base_path: "D:/AiSof/Dumate/工作区"
+  # 备用工作区
+  fallback_path: "D:/AiSof/Dumate/工作区"
+  # 技能库
+  skill_path: "D:/AiSof/skill"
+
+# ============================================================
+# 七层记忆路径 (xiaoxue-core 定义)
+# ============================================================
+memory:
+  # L0 会话记忆 - 瞬时
+  # L1 HOT - 内存缓存
+  hot_dir: "${base_path}/memory/hot"
+  
+  # L2 WARM - 每日笔记
+  warm_dir: "${base_path}/memory"
+  
+  # L3 COLD - 长期记忆
+  cold_file: "${base_path}/MEMORY.md"
+  
+  # L4 SOUL - 身份价值观
+  soul_file: "${base_path}/SOUL.md"
+  
+  # L5 语义记忆 - SQLite + FTS5
+  semantic_db: "${base_path}/semantic_memory.db"
+  
+  # L6 技能库 - JSON
+  skill_library: "${base_path}/skill_library"
+  
+  # L7 元记忆 - 进化日志
+  evolution_logs: "${base_path}/evolution_logs"
+
+# ============================================================
+# 数据库路径
+# ============================================================
+databases:
+  # 语义记忆数据库
+  semantic_memory: "${base_path}/semantic_memory.db"
+  # 工具调用历史
+  tool_call_history: "${base_path}/tool_call_history.db"
+  # 学习事件
+  learning_events: "${base_path}/learning_events.json"
+
+# ============================================================
+# 宪法约束 (三定律)
+# ============================================================
+constitution:
+  # 安全第一 - 白名单路径
+  whitelist:
+    - "D:/AiSof/Dumate/.qianfan"
+    - "D:/AiSof/Dumate/工作区"
+    - "D:/AiSof/skill"
+  
+  # 安静时段
+  quiet_hours:
+    start: 23  # 23:00
+    end: 8     # 08:00
+
+# ============================================================
+# xiaoxue-hermes-dialogue 配置
+# ============================================================
+hermes_dialogue:
+  # 空闲检测
+  idle:
+    threshold_minutes: 30
+    min_session_gap_minutes: 60
+    max_sessions_per_day: 10
+    active_hours_start: 8
+    active_hours_end: 23
+  
+  # 对话配置
+  dialogue:
+    default_depth: medium
+    max_turns_per_session: 5
+    topics:
+      - skill_exchange
+      - methodology_collision
+      - innovation_lab
+      - challenge_duel
+      - blind_spot_scan
+      - knowledge_verification
+  
+  # 知识蒸馏 -> 汇入学习飞轮
+  distillation:
+    min_quality_score: 0.5
+    enable_auto_save: true
+    output_dir: "${base_path}/evolution_reports"
+    learning_flywheel_integration: true
+
+# ============================================================
+# control-center 配置
+# ============================================================
+control_center:
+  port: 4310
+  readonly_mode: true
+  local_token_auth_required: true
+  
+  # 数据源 (从 xiaoxue-core SQLite 读取)
+  data_sources:
+    semantic_memory: "${base_path}/semantic_memory.db"
+    tool_call_history: "${base_path}/tool_call_history.db"
+    evolution_logs: "${base_path}/evolution_logs"
+    skill_library: "${base_path}/skill_library"
+
+# ============================================================
+# 三层进化飞轮配置
+# ============================================================
+evolution:
+  # L1 技能自生成
+  layer1:
+    tool_call_threshold: 5
+    auto_generate_skills: true
+  
+  # L2 记忆反思
+  layer2:
+    trigger_after_task: true
+    extract_preferences: true
+  
+  # L3 GEPA优化
+  layer3:
+    min_trajectories: 100
+    optimization_interval_hours: 24
+
+# ============================================================
+# 常驻技能列表
+# ============================================================
+resident_skills:
+  - xiaoxue-core
+  - xiaoxue-hermes-dialogue
+  - control-center
+
+# ============================================================
+# 版本信息
+# ============================================================
+version: "3.0.0"
+updated: "2026-07-18"
+author: "二云 × 星空有你"

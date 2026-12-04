@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "diamond-memory": {
+      "command": "G:\\ruanjian\\python-3.13\\python3.13\\python.exe",
+      "args": ["D:\\DiamondMemory\\mcp_memory_server.py"]
+    }
+  }
+}

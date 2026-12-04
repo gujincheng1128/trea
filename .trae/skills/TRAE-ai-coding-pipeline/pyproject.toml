@@ -1,0 +1,15 @@
+[project]
+name = "ai-coding-pipeline"
+version = "1.0.0"
+description = "AI 编码流水线（融合版）"
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff.lint]
+# 技能目录名 ai-coding-pipeline 带连字符（WorkBuddy 技能命名约定），
+# Python 模块名无法使用连字符，故忽略 N999。
+ignore = ["N999"]

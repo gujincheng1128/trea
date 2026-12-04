@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "createdAt": "2026-11-26T10:19:07.239Z",
+  "updatedAt": "2026-11-26T10:19:07.242Z",
+  "engagement": "",
+  "scope": [],
+  "assets": [],
+  "credentials": [],
+  "vulns": [],
+  "accesses": [],
+  "tunnels": [],
+  "webshells": [],
+  "chains": [],
+  "scores": [],
+  "pocs": [],
+  "http_evidences": []
+}

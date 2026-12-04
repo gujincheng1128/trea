@@ -1,0 +1,9 @@
+{
+  "intervalMinutes": 1,
+  "windowMinutes": 5,
+  "maxRetries": 5,
+  "daemonLogFile": "",
+  "retryCommand": "retry_last_task",
+  "backoffBaseSeconds": 2,
+  "backoffMaxSeconds": 60
+}

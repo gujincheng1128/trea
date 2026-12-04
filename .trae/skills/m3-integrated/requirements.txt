@@ -1,0 +1,9 @@
+# m3-integrated 运行时仅依赖 Python 标准库（无第三方强制依赖）
+# 以下为可选的开发/测试依赖，安装方式：pip install -r requirements-dev.txt
+
+# 可选：用于压测指标采样（bench/metrics.py 中 import psutil 会失败回退）
+# psutil>=5.9.0
+
+# 可选：用于代码检查与类型检查
+# ruff>=0.1.0
+# mypy>=1.0

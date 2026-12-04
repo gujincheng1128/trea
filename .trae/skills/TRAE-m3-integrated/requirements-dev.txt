@@ -1,0 +1,7 @@
+# 开发/测试依赖
+# 安装方式：pip install -r requirements-dev.txt
+
+pytest>=7.0.0
+ruff>=0.1.0
+mypy>=1.0.0
+psutil>=5.9.0
