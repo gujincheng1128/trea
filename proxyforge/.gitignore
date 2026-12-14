@@ -1,0 +1,43 @@
+# Rust
+/target
+**/*.rs.bk
+Cargo.lock
+
+# Rust local env
+/.cargo/
+/.rustup/
+/_rust_test/
+
+# Node / Frontend
+node_modules
+dist
+dist-ssr
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Tauri
+/src-tauri/target
+/src-tauri/gen
+**/Cargo.lock
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# IDE / OS
+Thumbs.db
+.vscode/
+.idea/
+
+# Custom project dirs
+/superpowers/
